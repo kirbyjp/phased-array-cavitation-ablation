@@ -27,7 +27,7 @@ The architecture is the idea. The reference concept is one implementation, chose
 
 > The novelty, if any exists after literature review, is expected to arise from the control architecture and sensor-fusion strategy rather than from any individual component technology.
 
-The components (micro-machined transducers, impedance sensing, passive cavitation detection, phased-array beamforming) each have existing research or clinical lineages. What this project proposes to examine is how they are combined: distributed interstitial probes that are both sensors and actuators, closed around a loop in which cavitation is the feedback signal.
+The components (micro-machined transducers, impedance sensing, passive cavitation detection, phased-array beamforming) each have existing research or clinical lineages. What this project proposes to examine is how they are combined: distributed interstitial probes that are both sensors and actuators, closed around a loop in which cavitation is the feedback signal. Sensor inputs may be evaluated according to estimated reliability, signal quality, treatment stage, and consistency with other observations. Adaptive sensor weighting is an established sensor-fusion technique; the research question is whether such methods improve control of a closed-loop interstitial cavitation system. The weighting mechanism itself should be considered part of the control architecture rather than a fixed property of any individual sensor.
 
 ---
 
