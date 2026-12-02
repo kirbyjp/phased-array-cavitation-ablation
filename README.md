@@ -23,6 +23,12 @@ The architecture is the idea. The reference concept is one implementation, chose
 
 **The central open question:** can cavitation be localized accurately enough, and quickly enough, to serve as the primary steering signal in a stable feedback loop, using elements small enough to fit in a needle?
 
+### Likely Contribution
+
+> The novelty, if any exists after literature review, is expected to arise from the control architecture and sensor-fusion strategy rather than from any individual component technology.
+
+The components (micro-machined transducers, impedance sensing, passive cavitation detection, phased-array beamforming) each have existing research or clinical lineages. What this project proposes to examine is how they are combined: distributed interstitial probes that are both sensors and actuators, closed around a loop in which cavitation is the feedback signal.
+
 ---
 
 ## Motivation
